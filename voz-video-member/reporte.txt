@@ -1,0 +1,42 @@
+VOZ EN OFF - VIDEO NOMOS MEMBER (voz clonada "Ximena")
+Generado: 2026-11-13, en la PC de George (solo CPU, Ryzen 5 5600G)
+
+MODELO
+- Chatterbox Multilingual TTS (ResembleAI/chatterbox, chatterbox-tts 0.1.7), language_id="es", device cpu
+- Entorno: D:\nomos-voz\venv  |  Script: D:\nomos-voz\gen_member_video.py
+- Referencia de voz: D:\nomos-voz\ref\ref_natural.wav (la misma del banco de 44 audios de Ximena)
+- Salida: WAV mono, 24 kHz
+
+TOMAS (4 por línea, semilla distinta en cada una)
+- a: exaggeration 0.60, cfg_weight 0.40, temperature 0.70  (anuncio)
+- b: exaggeration 0.65, cfg_weight 0.35, temperature 0.70  (anuncio, más enérgica)
+- c: exaggeration 0.55, cfg_weight 0.45, temperature 0.65  (anuncio, más contenida)
+- d: exaggeration 0.50, cfg_weight 0.25, temperature 0.75  (más natural/conversacional, ajustes parecidos al banco de Ximena)
+Todas las tomas están en tomas\ (vNN_a ... vNN_d).
+
+PRONUNCIACIÓN (texto escrito fonéticamente para el modelo)
+Member -> Mémber, Essential -> Esénshal, Premium -> Prímium, Spotify -> Espótifai, WhatsApp -> guatsap, app -> ap
+
+CONTROL DE CALIDAD
+- Transcripción con faster-whisper "medium" (int8, CPU), duración, ritmo y silencios internos.
+- Descartadas: v05_a (26 s, alucina un texto sin sentido al final), v05_d (20 s, alucina al final),
+  v09_a (cortada: solo dice "NOMOS Member"), v02_d ("Este es"), v04_b ("Tiene").
+- Nota: whisper escribe los números con dígitos ("399", "78 mil"); por eso la similitud baja en v05-v08 sin que haya error real.
+
+TOMAS ELEGIDAS
+v01 = v01_a   7.04 s  "Gimnasio, música, libros, cursos y gasolina. ¿Y si todo viniera en una sola membresía?"
+v02 = v02_b   1.72 s  "Esto es NOMOS Member."
+v03 = v03_b   6.64 s  "Si entrenas, si emprendes, si te gusta aprender o simplemente quieres ahorrar, esto es para ti."
+v04 = v04_d   2.56 s  "Tienes tres paquetes."   (alternativa más pausada: v04_c)
+v05 = v05_b  10.44 s  "Essential por 399 pesos al mes, descuentos en gasolina, una biblioteca con más de 78 mil libros, cursos, música y juegos en tu app."
+v06 = v06_a  10.44 s  "Member, el más elegido, por 499, todo lo anterior, más tu gimnasio incluido, y si lo pagas anual, te llevas Spotify Premium por 12 meses."
+v07 = v07_a   9.64 s  "Y Premium, por 1099, dos membresías de gimnasio, Spotify Premium, una consulta legal o fiscal cada mes y atención prioritaria."
+v08 = v08_c   6.56 s  "Ya está disponible. Entra a Member.grupo.nomos.mx o escríbenos por WhatsApp."
+v09 = v09_c   3.64 s  "NOMOS Member, todo en una sola membresía."
+Total voz elegida: ~58.6 s (sin pausas entre líneas)
+
+DUDAS
+- Nadie ha escuchado las tomas todavía: la selección es automática (texto + duración). Conviene que George las oiga;
+  si alguna suena plana, hay alternativas en tomas\ (las "d" son las más naturales).
+- v01: whisper puso signos de pregunta en v01_a y v01_c (entonación de pregunta); en v01_d la detectó como afirmación.
+- Los audios traen algo de silencio al inicio/final (hasta ~1 s en v04); recortar en la edición.
