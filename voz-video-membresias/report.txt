@@ -1,0 +1,36 @@
+VOZ EN OFF - VIDEO MEMBRESÍAS NOMOS MEMBER (voz clonada "Ximena")
+Generado: 2026-12-01, en la PC de George (CPU). Chatterbox Multilingual 0.1.7, language_id=es,
+referencia D:\nomos-voz\ref\ref_natural.wav, mismos ajustes que el video Member v3 (tomas a/b/c/d).
+QA: faster-whisper medium (int8). Toma elegida por texto, ritmo y silencios; A elegida a mano (A_b, única con entonación de pregunta).
+WAV mono 24 kHz, 16 bit, silencios de inicio/fin recortados (60 ms de margen). Whisper escribe Essential/Spotify/WhatsApp y números con cifras: es normal.
+
+id   toma    dur(s)  transcripción whisper
+A    A_b      2.85   ¿Qué trae cada paquete de NOMOS Member? Te lo enseñamos todo.
+B    B_c      3.87   Tienes tres paquetes, uno para cada ritmo de vida.
+C    C_d      5.20   Essential, 399 pesos al mes. Y todo esto ya viene incluido.
+D01  D01_d    3.41   Descuento en gasolina en Gasolineras San Luis.
+D02  D02_d    2.75   Ofertas en tiempo real.
+D03  D03_a    2.14   Tu música, en NUVO.
+D04  D04_d    1.22   Tu nube privada.
+D05  D05_a    3.02   Más de 78.000 libros.
+D06  D06_a    2.55   Cursos de grandes universidades.
+D07  D07_b    1.28   Juegos al Instante.
+D08  D08_d    3.00   Recetas y rutinas.
+D09  D09_b    2.50   Video con Inteligencia Artificial.
+D10  D10_c    1.36   Y la comunidad NOMOS.
+E    E_d      4.57   Member, el más elegido, $499 pesos al mes.
+F    F_b      3.53   Todo lo de Essential, más tu gimnasio incluido.
+G    G_a      5.82   Y si lo pagas al año, te ahorras casi mil pesos y te llevas Spotify Premium por 12 meses.
+H    H_c      4.61   Premium, 1099 pesos al mes. Lo más completo de NOMOS.
+I0   I0_a     2.43   Todo lo de Member. Y además...
+I1   I1_b     4.20   Dos accesos al gimnasio, para ti y un familiar.
+I2   I2_c     2.65   Spotify Premium Incluido.
+I3   I3_b     2.77   Una consulta legal o fiscal cada mes.
+I4   I4_c     3.37   Una cuenta para un familiar.
+I5   I5_b     2.29   Atención prioritaria por WhatsApp.
+I6   I6_d     2.84   Y acceso anticipado a todo lo nuevo.
+J    J_d      2.13   Compáralos y elige el tuyo.
+K    K_b      5.00   Y sin riesgo, tienes 5 días hábiles para arrepentirte, con reembolso.
+L    L_b      4.91   Pídelo hoy por WhatsApp NOMOS Member todo en una sola membresía.
+
+Total: 86.3 s de voz (sin pausas entre líneas)
