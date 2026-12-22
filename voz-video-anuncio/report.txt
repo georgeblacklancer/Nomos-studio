@@ -1,0 +1,27 @@
+VOZ EN OFF - ANUNCIO NOMOS MEMBER (voz clonada "Ximena")
+Generado: 2026-12-22, en la PC de George (CPU). Chatterbox Multilingual, language_id=es,
+referencia D:\nomos-voz\ref\ref_natural.wav, mismos ajustes que el video de membresías (tomas a/b/c/d).
+QA: faster-whisper medium (int8). Toma elegida por texto, ritmo y silencios. A1_c es la única con entonación de pregunta (y la de mejor puntaje).
+WAV mono 24 kHz, 16 bit, silencios de inicio/fin recortados (60 ms de margen). Whisper escribe Essential/Spotify/WhatsApp y números con cifras: es normal.
+
+id   toma    dur(s)   transcripción whisper
+A1   A1_c      3.33   ¿Y si una sola membresía te diera todo esto?
+B01  B01_d     2.45   Descuento en gasolina.
+B02  B02_b     0.98   Tu gimnasio.
+B03  B03_a     1.92   Más de 78.000 libros.
+B04  B04_c     2.58   Cursos de grandes universidades.
+B05  B05_a     2.56   Tu música y tu nube privada.
+B06  B06_c     2.36   Juegos al instante.
+B07  B07_a     4.13   Recetas y rutinas para ponerte en forma.
+B08  B08_b     2.50   Video con Inteligencia Artificial.
+B09  B09_d     4.89   Ofertas exclusivas y una comunidad que crece contigo.
+C1   C1_c      3.60   Todo esto es NOMOS Member, todo en una sola app.
+D1   D1_d      3.93   Y elige el paquete que va contigo.
+E1   E1_a      3.26   Essential, $399 pesos al mes.
+F1   F1_d      5.81   Member, el más elegido, 499, con tu gimnasio incluido.
+G1   G1_a      3.88   Y si lo pagas al año, te llevas Spotify Premium 12 meses.
+H1   H1_c      6.85   Premium 1099, 2 accesos al gimnasio, Spotify y una consulta legal o fiscal cada mes.
+I1   I1_a      5.27   Y sin riesgo, 5 días hábiles para arrepentirte con reembolso.
+J1   J1_a      5.14   Escríbenos hoy por WhatsApp, NOMOS Member, todo, en una sola membresía.
+
+Total de voz: 65.4 s (sin pausas entre líneas).
